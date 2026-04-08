@@ -1,0 +1,4 @@
+# Dépendances de Swiptch
+# Installez-les avec :  pip install -r requirements.txt
+
+customtkinter>=5.2.0
