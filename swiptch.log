@@ -1,0 +1,732 @@
+2026-04-07 21:19:58  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:19:59  INFO      === Swiptch v1.0.0  –  Windows ===
+2026-04-07 21:19:59  INFO      Fichier de profils absent → création du profil DHCP par défaut
+2026-04-07 21:19:59  DEBUG     get_interfaces – netsh output:
+
+Ã‰tat admin    Ã‰tat          Type            Nom de lâ€™interface
+-------------------------------------------------------------------------
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            Connexion au rÃ©seau local
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            OpenVPN Data Channel Offload for NordVPN
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            Stormshield OpenVPN Data Channel Offload
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            Connexion au rÃ©seau local 2
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            Ethernet 3
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            Ethernet 4
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            VMware Network Adapter VMnet1
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            VMware Network Adapter VMnet8
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            Ethernet 2
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            Ethernet
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            Wi-Fi
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            NordLynx
+
+
+2026-04-07 21:19:59  WARNING   get_interfaces – aucune interface trouvée, valeurs par défaut
+2026-04-07 21:19:59  INFO      Interfaces détectées : ['Ethernet', 'Wi-Fi']
+2026-04-07 21:19:59  INFO      Droits administrateur : False
+2026-04-07 21:19:59  INFO      Interfaces disponibles : ['Ethernet', 'Wi-Fi']
+2026-04-07 21:19:59  CRITICAL  Erreur fatale non gérée : ['tooltip_text'] are not supported arguments. Look at the documentation for supported arguments.
+Traceback (most recent call last):
+  File "C:\Users\anton\Nextcloud\Documents\swiptch\swiptch.py", line 1091, in main
+    app = SwiptchApp()
+          ^^^^^^^^^^^^
+  File "C:\Users\anton\Nextcloud\Documents\swiptch\swiptch.py", line 466, in __init__
+    self._build_ui()
+  File "C:\Users\anton\Nextcloud\Documents\swiptch\swiptch.py", line 488, in _build_ui
+    self._build_content()       # row 3 : formulaire principal
+    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anton\Nextcloud\Documents\swiptch\swiptch.py", line 567, in _build_content
+    self._build_iface_row(outer)   # row 0
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anton\Nextcloud\Documents\swiptch\swiptch.py", line 592, in _build_iface_row
+    ctk.CTkButton(
+  File "C:\Users\anton\AppData\Local\Programs\Python\Python312\Lib\site-packages\customtkinter\windows\widgets\ctk_button.py", line 52, in __init__
+    super().__init__(master=master, bg_color=bg_color, width=width, height=height, **kwargs)
+  File "C:\Users\anton\AppData\Local\Programs\Python\Python312\Lib\site-packages\customtkinter\windows\widgets\core_widget_classes\ctk_base_class.py", line 46, in __init__
+    check_kwargs_empty(kwargs, raise_error=True)
+  File "C:\Users\anton\AppData\Local\Programs\Python\Python312\Lib\site-packages\customtkinter\windows\widgets\utility\utility_functions.py", line 18, in check_kwargs_empty
+    raise ValueError(f"{list(kwargs_dict.keys())} are not supported arguments. Look at the documentation for supported arguments.")
+ValueError: ['tooltip_text'] are not supported arguments. Look at the documentation for supported arguments.
+2026-04-07 21:20:07  INFO      Application fermée.
+2026-04-07 21:21:03  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:21:03  INFO      === Swiptch v1.0.0  –  Windows ===
+2026-04-07 21:21:03  INFO      Profils chargés : ['DHCP']
+2026-04-07 21:21:03  DEBUG     get_interfaces – netsh output:
+
+Ã‰tat admin    Ã‰tat          Type            Nom de lâ€™interface
+-------------------------------------------------------------------------
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            Connexion au rÃ©seau local
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            OpenVPN Data Channel Offload for NordVPN
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            Stormshield OpenVPN Data Channel Offload
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            Connexion au rÃ©seau local 2
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            Ethernet 3
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            Ethernet 4
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            VMware Network Adapter VMnet1
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            VMware Network Adapter VMnet8
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            Ethernet 2
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            Ethernet
+ActivÃ©         DÃ©connectÃ©     DÃ©diÃ©            Wi-Fi
+ActivÃ©         ConnectÃ©       DÃ©diÃ©            NordLynx
+
+
+2026-04-07 21:21:03  INFO      Interfaces détectées : ['Connexion au rÃ©seau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au rÃ©seau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:21:03  INFO      Droits administrateur : False
+2026-04-07 21:21:03  INFO      Interfaces disponibles : ['Connexion au rÃ©seau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au rÃ©seau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:21:03  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:21:03  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:21:03  INFO      Interface graphique prête.
+2026-04-07 21:22:03  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:22:03  INFO      === Swiptch v1.0.0  –  Windows ===
+2026-04-07 21:22:03  INFO      Profils chargés : ['DHCP']
+2026-04-07 21:22:03  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:22:03  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:22:03  INFO      Droits administrateur : False
+2026-04-07 21:22:03  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:22:04  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:22:04  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:22:04  INFO      Interface graphique prête.
+2026-04-07 21:22:06  INFO      Application fermée.
+2026-04-07 21:23:36  INFO      Application fermée.
+2026-04-07 21:26:02  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:26:02  INFO      Pas de droits admin → demande d'élévation UAC
+2026-04-07 21:26:02  INFO      Tentative d'élévation UAC – python='C:\\Users\\anton\\AppData\\Local\\Programs\\Python\\Python312\\python.exe', script='C:\\Users\\anton\\Nextcloud\\Documents\\swiptch\\swiptch.py'
+2026-04-07 21:26:04  INFO      PowerShell Start-Process retcode=0
+2026-04-07 21:26:04  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:26:04  INFO      === Swiptch v1.0.0  –  Windows ===
+2026-04-07 21:26:04  INFO      Profils chargés : ['DHCP']
+2026-04-07 21:26:04  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:26:04  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:26:04  INFO      Droits administrateur : True
+2026-04-07 21:26:04  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:26:04  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:26:04  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:26:04  INFO      Interface graphique prête.
+2026-04-07 21:29:06  INFO      Démarrage – Python 3.12.10 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:29:06  INFO      === Swiptch v1.0.0  –  Windows ===
+2026-04-07 21:29:06  INFO      Profils chargés : ['DHCP']
+2026-04-07 21:29:06  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:29:06  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:29:06  INFO      Droits administrateur : False
+2026-04-07 21:29:06  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:29:06  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:29:06  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:29:06  INFO      Interface graphique prête.
+2026-04-07 21:29:08  INFO      Application fermée.
+2026-04-07 21:29:59  INFO      Démarrage – Python 3.12.10 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:29:59  INFO      === Swiptch v1.0.0  –  Windows ===
+2026-04-07 21:29:59  INFO      Profils chargés : ['DHCP']
+2026-04-07 21:29:59  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:29:59  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:29:59  INFO      Droits administrateur : False
+2026-04-07 21:29:59  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:29:59  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:29:59  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:29:59  INFO      Interface graphique prête.
+2026-04-07 21:30:01  INFO      Redémarrage en administrateur demandé par l'utilisateur.
+2026-04-07 21:30:01  INFO      Tentative d'élévation UAC – python='C:\\Users\\anton\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\python.exe', script='C:\\Users\\anton\\Nextcloud\\Documents\\swiptch\\swiptch.py'
+2026-04-07 21:30:02  INFO      PowerShell Start-Process retcode=0
+2026-04-07 21:30:02  INFO      Application fermée.
+2026-04-07 21:30:03  INFO      Démarrage – Python 3.12.10 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:30:03  INFO      === Swiptch v1.0.0  –  Windows ===
+2026-04-07 21:30:03  INFO      Profils chargés : ['DHCP']
+2026-04-07 21:30:03  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:30:03  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:30:03  INFO      Droits administrateur : True
+2026-04-07 21:30:03  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:30:03  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:30:03  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:30:03  INFO      Interface graphique prête.
+2026-04-07 21:33:07  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:33:07  INFO      === Swiptch v1.0.0  –  Windows ===
+2026-04-07 21:33:07  INFO      Profils chargés : ['DHCP']
+2026-04-07 21:33:07  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:33:07  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:33:07  INFO      Droits administrateur : True
+2026-04-07 21:33:07  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:33:08  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:33:08  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:33:08  INFO      Interface graphique prête.
+2026-04-07 21:33:45  INFO      Profil créé : Stormshield
+2026-04-07 21:33:45  DEBUG     Chargement profil : {'name': 'Stormshield', 'is_dhcp': False, 'ip': '', 'mask': '255.255.255.0', 'gateway': '', 'dns1': '8.8.8.8', 'dns2': '8.8.4.4', 'locked': False}
+2026-04-07 21:33:45  DEBUG     status → Profil chargé : Stormshield
+2026-04-07 21:34:20  DEBUG     status → Application de la configuration en cours…
+2026-04-07 21:34:20  INFO      apply_static('Ethernet 2', ip=192.168.200.253, mask=255.255.255.0, gw=192.168.200.254, dns=1.1.1.1/1.0.0.1)
+2026-04-07 21:34:20  DEBUG     Commande : netsh interface ip set address name=Ethernet 2 source=static addr=192.168.200.253 mask=255.255.255.0 gateway=192.168.200.254
+2026-04-07 21:34:21  DEBUG       → OK  
+2026-04-07 21:34:21  DEBUG     Commande : netsh interface ip set dns name=Ethernet 2 source=static addr=1.1.1.1 register=primary
+2026-04-07 21:34:21  DEBUG       → OK  
+2026-04-07 21:34:21  DEBUG     Commande : netsh interface ip add dns name=Ethernet 2 addr=1.0.0.1 index=2
+2026-04-07 21:34:21  DEBUG       → OK  
+2026-04-07 21:34:21  DEBUG     status → ✓ Configuration appliquée sur Ethernet 2
+2026-04-07 21:34:47  INFO      Sélection du profil [0] : DHCP
+2026-04-07 21:34:47  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:34:47  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:34:49  INFO      Sélection du profil [1] : Stormshield
+2026-04-07 21:34:49  DEBUG     Chargement profil : {'name': 'Stormshield', 'is_dhcp': False, 'ip': '192.168.200.253', 'mask': '255.255.255.0', 'gateway': '192.168.200.254', 'dns1': '1.1.1.1', 'dns2': '1.0.0.1', 'locked': False}
+2026-04-07 21:34:49  DEBUG     status → Profil chargé : Stormshield
+2026-04-07 21:43:25  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:43:25  INFO      === Swiptch v1.1.0  –  Windows ===
+2026-04-07 21:43:25  INFO      Profils chargés : ['DHCP', 'Stormshield']
+2026-04-07 21:43:26  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:43:26  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:43:26  INFO      Droits administrateur : False
+2026-04-07 21:43:26  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:43:26  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:43:26  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:43:26  INFO      Interface graphique prête.
+2026-04-07 21:43:26  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:43:26  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:43:28  DEBUG       → OK  True
+2026-04-07 21:44:53  INFO      Application fermée.
+2026-04-07 21:44:55  INFO      Application fermée.
+2026-04-07 21:45:29  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:45:30  INFO      === Swiptch v1.1.0  –  Windows ===
+2026-04-07 21:45:30  INFO      Profils chargés : ['DHCP', 'Stormshield']
+2026-04-07 21:45:30  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:45:30  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:45:30  INFO      Droits administrateur : True
+2026-04-07 21:45:30  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:45:30  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:45:30  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:45:30  INFO      Interface graphique prête.
+2026-04-07 21:45:30  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:45:30  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:45:31  DEBUG       → OK  True
+2026-04-07 21:45:38  INFO      Sélection du profil [1] : Stormshield
+2026-04-07 21:45:38  DEBUG     Chargement profil : {'name': 'Stormshield', 'is_dhcp': False, 'ip': '192.168.200.253', 'mask': '255.255.255.0', 'gateway': '192.168.200.254', 'dns1': '1.1.1.1', 'dns2': '1.0.0.1', 'locked': False}
+2026-04-07 21:45:38  DEBUG     status → Profil chargé : Stormshield
+2026-04-07 21:45:38  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:45:38  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:45:38  DEBUG       → OK  True
+2026-04-07 21:45:39  DEBUG     status → Lecture de la configuration en cours…
+2026-04-07 21:45:39  INFO      detect_config('Connexion au réseau local')
+2026-04-07 21:45:39  DEBUG     Commande : netsh interface ip show config name=Connexion au réseau local
+2026-04-07 21:45:39  DEBUG       → OK  Configuration pour l’interface « Connexion au réseau local »
+    DHCP activé:                          Oui
+    Métrique de l’interface :            
+2026-04-07 21:45:39  INFO      detect_config résultat : {'dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': ''}
+2026-04-07 21:45:39  INFO      Sélection du profil [0] : DHCP
+2026-04-07 21:45:39  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:45:39  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:45:39  DEBUG     status → Configuration détectée : DHCP
+2026-04-07 21:45:39  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:45:39  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:45:40  DEBUG       → OK  True
+2026-04-07 21:45:45  DEBUG     status → Lecture de la configuration en cours…
+2026-04-07 21:45:45  INFO      detect_config('Ethernet 2')
+2026-04-07 21:45:45  DEBUG     Commande : netsh interface ip show config name=Ethernet 2
+2026-04-07 21:45:45  DEBUG       → OK  Configuration pour l’interface « Ethernet 2 »
+    DHCP activé :                         Non
+    Adresse IP :                           192.168.200.2
+2026-04-07 21:45:45  INFO      detect_config résultat : {'dhcp': False, 'ip': '192.168.200.253', 'mask': '192.168.200.0', 'gateway': '192.168.200.254', 'dns1': '1.1.1.1', 'dns2': ''}
+2026-04-07 21:45:45  INFO      Sélection du profil [1] : Stormshield
+2026-04-07 21:45:45  DEBUG     Chargement profil : {'name': 'Stormshield', 'is_dhcp': False, 'ip': '192.168.200.253', 'mask': '255.255.255.0', 'gateway': '192.168.200.254', 'dns1': '1.1.1.1', 'dns2': '1.0.0.1', 'locked': False}
+2026-04-07 21:45:45  DEBUG     status → Profil chargé : Stormshield
+2026-04-07 21:45:45  DEBUG     status → Configuration détectée : 192.168.200.253
+2026-04-07 21:45:45  DEBUG     get_ipv6_state('Ethernet 2')
+2026-04-07 21:45:45  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Ethernet 2" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:45:46  DEBUG       → OK  True
+2026-04-07 21:45:57  DEBUG     status → Test de connectivité en cours…
+2026-04-07 21:45:57  DEBUG     ping_host('192.168.200.254', count=3)
+2026-04-07 21:45:57  DEBUG     ping_host('1.1.1.1', count=3)
+2026-04-07 21:45:57  DEBUG     ping_host('1.0.0.1', count=3)
+2026-04-07 21:45:59  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  192.168.200.254 avec 32 octets de donn‚esÿ:
+R‚ponse de 192.168.200.254ÿ: octets=32 temps<1ms TTL=64
+R‚ponse de 192.168.200.254ÿ: octets=32 temps<1ms TTL=64
+R‚ponse de 192.168.200.254ÿ: octets=32 temps<1ms TTL=64
+
+Statistiques Ping pour 192.168.200.254:
+    Paquets
+2026-04-07 21:45:59  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 0, 'loss_pct': 100}
+2026-04-07 21:45:59  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:45:59  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  1.0.0.1 avec 32 octets de donn‚esÿ:
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=14 ms TTL=54
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=13 ms TTL=54
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=13 ms TTL=54
+
+Statistiques Ping pour 1.0.0.1:
+    Paquetsÿ: envoy‚s = 3, re‡us = 3, perdus 
+2026-04-07 21:45:59  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 13, 'loss_pct': 100}
+2026-04-07 21:45:59  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:45:59  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  1.1.1.1 avec 32 octets de donn‚esÿ:
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=15 ms TTL=54
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=13 ms TTL=54
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=14 ms TTL=54
+
+Statistiques Ping pour 1.1.1.1:
+    Paquetsÿ: envoy‚s = 3, re‡us = 3, perdus 
+2026-04-07 21:45:59  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 14, 'loss_pct': 100}
+2026-04-07 21:45:59  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:46:33  INFO      Toggle IPv6 → désactiver sur 'Ethernet 2'
+2026-04-07 21:46:33  DEBUG     status → IPv6 : désactiver en cours…
+2026-04-07 21:46:33  INFO      set_ipv6_state('Ethernet 2', False) – désactiver IPv6
+2026-04-07 21:46:33  DEBUG     Commande : powershell -NoProfile -Command Disable-NetAdapterBinding -Name "Ethernet 2" -ComponentID ms_tcpip6
+2026-04-07 21:46:35  DEBUG       → OK  
+2026-04-07 21:46:35  DEBUG     status → IPv6 désactivé sur Ethernet 2
+2026-04-07 21:46:35  DEBUG     status → Application de la configuration en cours…
+2026-04-07 21:46:35  INFO      apply_static('Ethernet 2', ip=192.168.200.253, mask=192.168.200.0, gw=192.168.200.254, dns=1.1.1.1/1.0.0.1)
+2026-04-07 21:46:35  DEBUG     Commande : netsh interface ip set address name=Ethernet 2 source=static addr=192.168.200.253 mask=192.168.200.0 gateway=192.168.200.254
+2026-04-07 21:46:35  ERROR       → ECHEC (code 1)  Paramètre mask non valide (192.168.200.0).
+2026-04-07 21:46:35  DEBUG     status → ✗ Échec de la configuration
+2026-04-07 21:47:56  DEBUG     status → Application de la configuration en cours…
+2026-04-07 21:47:56  INFO      apply_static('Ethernet 2', ip=192.168.200.253, mask=255.255.255.0, gw=192.168.200.254, dns=1.1.1.1/1.0.0.1)
+2026-04-07 21:47:56  DEBUG     Commande : netsh interface ip set address name=Ethernet 2 source=static addr=192.168.200.253 mask=255.255.255.0 gateway=192.168.200.254
+2026-04-07 21:47:56  DEBUG       → OK  
+2026-04-07 21:47:56  DEBUG     Commande : netsh interface ip set dns name=Ethernet 2 source=static addr=1.1.1.1 register=primary
+2026-04-07 21:47:56  DEBUG       → OK  
+2026-04-07 21:47:56  DEBUG     Commande : netsh interface ip add dns name=Ethernet 2 addr=1.0.0.1 index=2
+2026-04-07 21:47:57  DEBUG       → OK  
+2026-04-07 21:47:57  DEBUG     status → ✓ Configuration appliquée sur Ethernet 2
+2026-04-07 21:47:58  DEBUG     status → Test de connectivité en cours…
+2026-04-07 21:47:58  DEBUG     ping_host('192.168.200.254', count=3)
+2026-04-07 21:47:58  DEBUG     ping_host('1.1.1.1', count=3)
+2026-04-07 21:47:58  DEBUG     ping_host('1.0.0.1', count=3)
+2026-04-07 21:48:01  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  1.0.0.1 avec 32 octets de donn‚esÿ:
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=14 ms TTL=54
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=14 ms TTL=54
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=13 ms TTL=54
+
+Statistiques Ping pour 1.0.0.1:
+    Paquetsÿ: envoy‚s = 3, re‡us = 3, perdus 
+2026-04-07 21:48:01  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 13, 'loss_pct': 100}
+2026-04-07 21:48:01  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:48:01  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  1.1.1.1 avec 32 octets de donn‚esÿ:
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=13 ms TTL=54
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=14 ms TTL=54
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=14 ms TTL=54
+
+Statistiques Ping pour 1.1.1.1:
+    Paquetsÿ: envoy‚s = 3, re‡us = 3, perdus 
+2026-04-07 21:48:01  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 13, 'loss_pct': 100}
+2026-04-07 21:48:01  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:48:02  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  192.168.200.254 avec 32 octets de donn‚esÿ:
+R‚ponse de 192.168.200.254ÿ: octets=32 temps<1ms TTL=64
+D‚lai d'attente de la demande d‚pass‚.
+D‚lai d'attente de la demande d‚pass‚.
+
+Statistiques Ping pour 192.168.200.254:
+    Paquetsÿ: envoy‚s = 3, re‡us = 1, perdus 
+2026-04-07 21:48:02  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 0, 'loss_pct': 100}
+2026-04-07 21:48:02  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:52:15  DEBUG     status → Application de la configuration en cours…
+2026-04-07 21:52:15  INFO      apply_static('Ethernet 2', ip=192.168.200.253, mask=255.255.255.0, gw=192.168.200.252, dns=1.1.1.1/1.0.0.1)
+2026-04-07 21:52:15  DEBUG     Commande : netsh interface ip set address name=Ethernet 2 source=static addr=192.168.200.253 mask=255.255.255.0 gateway=192.168.200.252
+2026-04-07 21:52:15  DEBUG       → OK  
+2026-04-07 21:52:15  DEBUG     Commande : netsh interface ip set dns name=Ethernet 2 source=static addr=1.1.1.1 register=primary
+2026-04-07 21:52:15  DEBUG       → OK  
+2026-04-07 21:52:15  DEBUG     Commande : netsh interface ip add dns name=Ethernet 2 addr=1.0.0.1 index=2
+2026-04-07 21:52:15  DEBUG       → OK  
+2026-04-07 21:52:15  DEBUG     status → ✓ Configuration appliquée sur Ethernet 2
+2026-04-07 21:52:19  DEBUG     status → Test de connectivité en cours…
+2026-04-07 21:52:19  DEBUG     ping_host('192.168.200.252', count=3)
+2026-04-07 21:52:19  DEBUG     ping_host('1.1.1.1', count=3)
+2026-04-07 21:52:19  DEBUG     ping_host('1.0.0.1', count=3)
+2026-04-07 21:52:21  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  1.0.0.1 avec 32 octets de donn‚esÿ:
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=14 ms TTL=54
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=13 ms TTL=54
+R‚ponse de 1.0.0.1ÿ: octets=32 temps=14 ms TTL=54
+
+Statistiques Ping pour 1.0.0.1:
+    Paquetsÿ: envoy‚s = 3, re‡us = 3, perdus 
+2026-04-07 21:52:21  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 13, 'loss_pct': 100}
+2026-04-07 21:52:21  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  1.1.1.1 avec 32 octets de donn‚esÿ:
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=14 ms TTL=54
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=14 ms TTL=54
+R‚ponse de 1.1.1.1ÿ: octets=32 temps=14 ms TTL=54
+
+Statistiques Ping pour 1.1.1.1:
+    Paquetsÿ: envoy‚s = 3, re‡us = 3, perdus 
+2026-04-07 21:52:21  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 14, 'loss_pct': 100}
+2026-04-07 21:52:21  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:52:21  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:52:24  DEBUG     ping output:
+
+Envoi d'une requˆte 'Ping'  192.168.200.252 avec 32 octets de donn‚esÿ:
+D‚lai d'attente de la demande d‚pass‚.
+D‚lai d'attente de la demande d‚pass‚.
+D‚lai d'attente de la demande d‚pass‚.
+
+Statistiques Ping pour 192.168.200.252:
+    Paquetsÿ: envoy‚s = 3, re‡us = 0, perdus = 3 (perte 100%),
+2026-04-07 21:52:24  DEBUG     ping_host résultat : {'success': False, 'avg_ms': None, 'loss_pct': 100}
+2026-04-07 21:52:24  DEBUG     status → Test de connectivité terminé
+2026-04-07 21:56:08  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-07 21:56:08  INFO      === Swiptch v1.1.0  –  Windows ===
+2026-04-07 21:56:08  INFO      Profils chargés : ['DHCP', 'Stormshield']
+2026-04-07 21:56:08  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:56:08  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:56:08  INFO      Droits administrateur : True
+2026-04-07 21:56:08  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:56:08  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:56:08  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:56:08  INFO      Interface graphique prête.
+2026-04-07 21:56:08  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:56:08  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:56:09  DEBUG       → OK  True
+2026-04-07 21:57:13  INFO      Sélection du profil [0] : DHCP
+2026-04-07 21:57:13  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:57:13  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:57:13  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:57:13  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:57:14  INFO      Sélection du profil [1] : Stormshield
+2026-04-07 21:57:14  DEBUG     Chargement profil : {'name': 'Stormshield', 'is_dhcp': False, 'ip': '192.168.200.253', 'mask': '255.255.255.0', 'gateway': '192.168.200.252', 'dns1': '1.1.1.1', 'dns2': '1.0.0.1', 'locked': False}
+2026-04-07 21:57:14  DEBUG     status → Profil chargé : Stormshield
+2026-04-07 21:57:14  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:57:14  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:57:14  DEBUG       → OK  True
+2026-04-07 21:57:14  DEBUG       → OK  True
+2026-04-07 21:57:25  DEBUG     status → Application de la configuration en cours…
+2026-04-07 21:57:25  INFO      apply_static('Connexion au réseau local', ip=192.168.200.253, mask=255.255.255.0, gw=192.168.200.254, dns=1.1.1.1/1.0.0.1)
+2026-04-07 21:57:25  DEBUG     Commande : netsh interface ip set address name=Connexion au réseau local source=static addr=192.168.200.253 mask=255.255.255.0 gateway=192.168.200.254
+2026-04-07 21:57:25  ERROR       → ECHEC (code 1)  L’objet existe déjà.
+2026-04-07 21:57:25  DEBUG     status → ✗ Échec de la configuration
+2026-04-07 21:57:36  INFO      Sélection du profil [0] : DHCP
+2026-04-07 21:57:36  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:57:36  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:57:36  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:57:36  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:57:37  DEBUG       → OK  True
+2026-04-07 21:57:40  DEBUG     status → Activation du DHCP en cours…
+2026-04-07 21:57:40  INFO      apply_dhcp('Connexion au réseau local')
+2026-04-07 21:57:40  DEBUG     Commande : netsh interface ip set address name=Connexion au réseau local source=dhcp
+2026-04-07 21:57:40  ERROR       → ECHEC (code 1)  DHCP est déjà activé sur cette interface.
+2026-04-07 21:57:40  DEBUG     status → ✗ Échec de l'activation DHCP
+2026-04-07 21:57:43  INFO      Sélection du profil [1] : Stormshield
+2026-04-07 21:57:43  DEBUG     Chargement profil : {'name': 'Stormshield', 'is_dhcp': False, 'ip': '192.168.200.253', 'mask': '255.255.255.0', 'gateway': '192.168.200.254', 'dns1': '1.1.1.1', 'dns2': '1.0.0.1', 'locked': False}
+2026-04-07 21:57:43  DEBUG     status → Profil chargé : Stormshield
+2026-04-07 21:57:43  DEBUG     get_ipv6_state('Connexion au réseau local')
+2026-04-07 21:57:43  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Connexion au réseau local" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:57:44  DEBUG       → OK  True
+2026-04-07 21:57:50  DEBUG     status → Application de la configuration en cours…
+2026-04-07 21:57:50  INFO      apply_static('Ethernet 2', ip=192.168.200.253, mask=255.255.255.0, gw=192.168.200.254, dns=1.1.1.1/1.0.0.1)
+2026-04-07 21:57:50  DEBUG     Commande : netsh interface ip set address name=Ethernet 2 source=static addr=192.168.200.253 mask=255.255.255.0 gateway=192.168.200.254
+2026-04-07 21:57:51  DEBUG       → OK  
+2026-04-07 21:57:51  DEBUG     Commande : netsh interface ip set dns name=Ethernet 2 source=static addr=1.1.1.1 register=primary
+2026-04-07 21:57:51  DEBUG       → OK  
+2026-04-07 21:57:51  DEBUG     Commande : netsh interface ip add dns name=Ethernet 2 addr=1.0.0.1 index=2
+2026-04-07 21:57:51  DEBUG       → OK  
+2026-04-07 21:57:51  DEBUG     status → ✓ Configuration appliquée sur Ethernet 2
+2026-04-07 21:58:00  DEBUG     status → Actualisation des interfaces…
+2026-04-07 21:58:00  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-07 21:58:00  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-07 21:58:00  DEBUG     status → 12 interface(s) détectée(s)
+2026-04-07 21:58:03  DEBUG     status → Lecture de la configuration en cours…
+2026-04-07 21:58:03  INFO      detect_config('Ethernet')
+2026-04-07 21:58:03  DEBUG     Commande : netsh interface ip show config name=Ethernet
+2026-04-07 21:58:03  DEBUG       → OK  Configuration pour l’interface « Ethernet »
+    DHCP activé:                          Oui
+    Adresse IP :                           192.168.50.20
+
+2026-04-07 21:58:03  INFO      detect_config résultat : {'dhcp': True, 'ip': '192.168.50.20', 'mask': '192.168.50.0', 'gateway': '192.168.50.254', 'dns1': '', 'dns2': ''}
+2026-04-07 21:58:03  INFO      Sélection du profil [0] : DHCP
+2026-04-07 21:58:03  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-07 21:58:03  DEBUG     status → Profil chargé : DHCP
+2026-04-07 21:58:03  DEBUG     status → Configuration détectée : DHCP
+2026-04-07 21:58:03  DEBUG     get_ipv6_state('Ethernet')
+2026-04-07 21:58:03  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Ethernet" -ComponentID ms_tcpip6).Enabled
+2026-04-07 21:58:04  DEBUG       → OK  False
+2026-04-07 21:59:53  INFO      Application fermée.
+2026-04-08 19:35:07  INFO      Démarrage – Python 3.12.3 – Windows – APP_DIR=C:\Users\anton\Nextcloud\Documents\swiptch
+2026-04-08 19:35:07  INFO      === Swiptch v1.1.0  –  Windows ===
+2026-04-08 19:35:07  INFO      Profils chargés : ['DHCP', 'Stormshield']
+2026-04-08 19:35:07  DEBUG     get_interfaces – netsh output:
+
+État admin    État          Type            Nom de l’interface
+-------------------------------------------------------------------------
+Activé         Déconnecté     Dédié            Connexion au réseau local
+Activé         Déconnecté     Dédié            OpenVPN Data Channel Offload for NordVPN
+Activé         Déconnecté     Dédié            Stormshield OpenVPN Data Channel Offload
+Activé         Déconnecté     Dédié            Connexion au réseau local 2
+Activé         Connecté       Dédié            Ethernet 3
+Activé         Connecté       Dédié            Ethernet 4
+Activé         Connecté       Dédié            VMware Network Adapter VMnet1
+Activé         Connecté       Dédié            VMware Network Adapter VMnet8
+Activé         Connecté       Dédié            Ethernet 2
+Activé         Connecté       Dédié            Ethernet
+Activé         Déconnecté     Dédié            Wi-Fi
+Activé         Connecté       Dédié            NordLynx
+
+
+2026-04-08 19:35:07  INFO      Interfaces détectées : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-08 19:35:07  INFO      Droits administrateur : True
+2026-04-08 19:35:07  INFO      Interfaces disponibles : ['Connexion au réseau local', 'OpenVPN Data Channel Offload for NordVPN', 'Stormshield OpenVPN Data Channel Offload', 'Connexion au réseau local 2', 'Ethernet 3', 'Ethernet 4', 'VMware Network Adapter VMnet1', 'VMware Network Adapter VMnet8', 'Ethernet 2', 'Ethernet', 'Wi-Fi', 'NordLynx']
+2026-04-08 19:35:07  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-08 19:35:07  DEBUG     status → Profil chargé : DHCP
+2026-04-08 19:35:07  INFO      Interface graphique prête.
+2026-04-08 19:35:07  DEBUG     get_ipv6_state('Ethernet 3')
+2026-04-08 19:35:07  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Ethernet 3" -ComponentID ms_tcpip6).Enabled
+2026-04-08 19:35:09  DEBUG       → OK  True
+2026-04-08 19:35:21  DEBUG     status → Lecture de la configuration en cours…
+2026-04-08 19:35:21  INFO      detect_config('Ethernet')
+2026-04-08 19:35:21  DEBUG     detect_config netsh output:
+
+Configuration pour l’interface « Ethernet »
+    DHCP activé:                          Oui
+    Adresse IP :                           192.168.50.20
+    Préfixe de sous-réseau :               192.168.50.0/24 (masque 255.255.255.0)
+    Passerelle par défaut :               192.168.50.254
+    Métrique de passerelle :              0
+    Métrique de l’interface :             25
+    Serveurs DNS configurés via DHCP :     192.168.40.250
+    Enregistrer avec le suffixe :           Principale uniquement
+    Serveurs WINS configurés via DHCP :     Aucun
+
+
+2026-04-08 19:35:21  INFO      detect_config résultat : {'dhcp': True, 'ip': '192.168.50.20', 'mask': '255.255.255.0', 'gateway': '192.168.50.254', 'dns1': '192.168.40.250', 'dns2': ''}
+2026-04-08 19:35:21  INFO      Sélection du profil [0] : DHCP
+2026-04-08 19:35:21  DEBUG     Chargement profil : {'name': 'DHCP', 'is_dhcp': True, 'ip': '', 'mask': '', 'gateway': '', 'dns1': '', 'dns2': '', 'locked': True}
+2026-04-08 19:35:21  DEBUG     status → Profil chargé : DHCP
+2026-04-08 19:35:21  DEBUG     status → Configuration détectée : DHCP
+2026-04-08 19:35:21  DEBUG     get_ipv6_state('Ethernet')
+2026-04-08 19:35:21  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Ethernet" -ComponentID ms_tcpip6).Enabled
+2026-04-08 19:35:22  DEBUG       → OK  False
+2026-04-08 19:39:33  INFO      Sélection du profil [1] : Stormshield
+2026-04-08 19:39:33  DEBUG     Chargement profil : {'name': 'Stormshield', 'is_dhcp': False, 'ip': '192.168.200.253', 'mask': '255.255.255.0', 'gateway': '192.168.200.254', 'dns1': '1.1.1.1', 'dns2': '1.0.0.1', 'locked': False}
+2026-04-08 19:39:33  DEBUG     status → Profil chargé : Stormshield
+2026-04-08 19:39:33  DEBUG     get_ipv6_state('Ethernet')
+2026-04-08 19:39:33  DEBUG     Commande : powershell -NoProfile -Command (Get-NetAdapterBinding -Name "Ethernet" -ComponentID ms_tcpip6).Enabled
+2026-04-08 19:39:34  DEBUG       → OK  False
+2026-04-08 19:39:39  DEBUG     status → Lecture de la configuration en cours…
+2026-04-08 19:39:39  INFO      detect_config('Ethernet 2')
+2026-04-08 19:39:39  DEBUG     detect_config netsh output:
+
+Configuration pour l’interface « Ethernet 2 »
+    DHCP activé :                         Non
+    Adresse IP :                           192.168.200.253
+    Préfixe de sous-réseau :               192.168.200.0/24 (masque 255.255.255.0)
+    Passerelle par défaut :               192.168.200.254
+    Métrique de passerelle :              1
+    Métrique de l’interface :             25
+    Serveurs DNS configurés statiquement : 1.1.1.1
+                                          1.0.0.1
+    Enregistrer avec le suffixe :           Principale uniquement
+    Serveurs WINS configurés statiquemen
+2026-04-08 19:39:39  INFO      detect_config résultat : {'dhcp': False, 'ip': '192.168.200.253', 'mask': '255.255.255.0', 'gateway': '192.168.200.254', 'dns1': '1.1.1.1', 'dns2': ''}
+2026-04-08 19:39:39  DEBUG     status → Configuration détectée : 192.168.200.253
+2026-04-08 19:39:45  DEBUG     status → Test de connectivité en cours…
+2026-04-08 19:39:45  DEBUG     ping_host('192.168.200.254', count=3)
+2026-04-08 19:39:45  DEBUG     ping_host('1.1.1.1', count=3)
+2026-04-08 19:39:45  DEBUG     ping_host('1.0.0.1', count=3)
+2026-04-08 19:39:47  DEBUG     ping output (returncode=0):
+
+Envoi d'une requête 'Ping'  192.168.200.254 avec 32 octets de données :
+Réponse de 192.168.200.254 : octets=32 temps<1ms TTL=64
+Réponse de 192.168.200.254 : octets=32 temps<1ms TTL=64
+Réponse de 192.168.200.254 : octets=32 temps<1ms TTL=64
+
+Statistiques Ping pour 192.168.200.254:
+    Paquets : envoyés = 3, reçus = 3, perdus = 0 (perte 0%),
+Durée approximative des boucles en millisecondes 
+2026-04-08 19:39:47  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 0, 'loss_pct': 100}
+2026-04-08 19:39:47  DEBUG     status → Test de connectivité terminé
+2026-04-08 19:39:47  DEBUG     ping output (returncode=0):
+
+Envoi d'une requête 'Ping'  1.0.0.1 avec 32 octets de données :
+Réponse de 1.0.0.1 : octets=32 temps=13 ms TTL=54
+Réponse de 1.0.0.1 : octets=32 temps=14 ms TTL=54
+Réponse de 1.0.0.1 : octets=32 temps=13 ms TTL=54
+
+Statistiques Ping pour 1.0.0.1:
+    Paquets : envoyés = 3, reçus = 3, perdus = 0 (perte 0%),
+Durée approximative des boucles en millisecondes :
+    Minimum = 13ms, Maximum = 1
+2026-04-08 19:39:47  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 13, 'loss_pct': 100}
+2026-04-08 19:39:47  DEBUG     status → Test de connectivité terminé
+2026-04-08 19:39:47  DEBUG     ping output (returncode=0):
+
+Envoi d'une requête 'Ping'  1.1.1.1 avec 32 octets de données :
+Réponse de 1.1.1.1 : octets=32 temps=14 ms TTL=54
+Réponse de 1.1.1.1 : octets=32 temps=14 ms TTL=54
+Réponse de 1.1.1.1 : octets=32 temps=14 ms TTL=54
+
+Statistiques Ping pour 1.1.1.1:
+    Paquets : envoyés = 3, reçus = 3, perdus = 0 (perte 0%),
+Durée approximative des boucles en millisecondes :
+    Minimum = 14ms, Maximum = 1
+2026-04-08 19:39:47  DEBUG     ping_host résultat : {'success': True, 'avg_ms': 14, 'loss_pct': 100}
+2026-04-08 19:39:47  DEBUG     status → Test de connectivité terminé
+2026-04-08 20:07:00  INFO      Application fermée.

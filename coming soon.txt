@@ -1,0 +1,6 @@
+Corriger la détéction
+Revoir le processus de ping
+Faire un cleancommit et un README
+Mise des DNS de cloudflare par défaut
+Détection des DNS fixe en DHCP
+Mise par défaut d'une carte importante Ethernet ou Wi-Fi
